@@ -9,22 +9,30 @@
         android:icon="@mipmap/ic_launcher"
         android:label="@string/app_name"
         android:roundIcon="@mipmap/ic_launcher_round"
-        android:supportsRtl="true"
-        android:theme="@style/Theme.CleanEnergies">
+        android:supportsRtl="true">
+
+        <!-- Pantalla de Login: sin ActionBar -->
         <activity
             android:name=".CleanLogin"
             android:exported="true"
+            android:theme="@style/Theme.CleanLogin"
             android:windowSoftInputMode="adjustResize">
+
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+
         </activity>
+
+        <!-- Pantalla principal: con ActionBar -->
         <activity
             android:name=".CleanLanding"
             android:exported="false"
+            android:theme="@style/Theme.CleanLanding"
+            android:parentActivityName=".CleanLogin"
             android:windowSoftInputMode="adjustResize" />
+
     </application>
 
 </manifest>
